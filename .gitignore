@@ -1,0 +1,8 @@
+/build/
+*.user
+.vs/
+.vscode/
+/layout.txt*
+/Shortcuts/
+/Files/
+/Recovery/
